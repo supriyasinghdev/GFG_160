@@ -1,174 +1,92 @@
+<!-- markdownlint-disable MD013 MD033 MD041 -->
 <div align="center">
 
-# GFG 160 — 160 Days of Problem Solving
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2f8d46&height=200&section=header&text=GFG%20160&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=160%20Days%20of%20Problem%20Solving%20in%20C%2B%2B&descAlignY=58&descSize=18" alt="GFG 160 Banner" />
 
-**Clean, optimal C++ solutions with intuition, dry runs, and complexity analysis for the GeeksforGeeks 160-Day DSA Challenge.**
+<a href="https://www.geeksforgeeks.org/batch/gfg-160-problems">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F8D46&center=true&vCenter=true&width=560&lines=160+Days+of+DSA+%E2%80%A2+GeeksforGeeks;Clean+%26+Optimal+C%2B%2B+Solutions;Time+%26+Space+Complexity+Analyzed;1+%2F+160+Solved+%E2%80%A2+Consistency+is+Key!" alt="Typing SVG" />
+</a>
 
-[![Challenge](https://img.shields.io/badge/Challenge-GFG%20160%20Days-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/batch/gfg-160-problems)
-[![Language](https://img.shields.io/badge/Language-C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](#how-to-run-locally)
-[![Progress](https://img.shields.io/badge/Progress-1%20%2F%20160%20Solved-0969DA?style=for-the-badge)](#progress-overview)
-[![Maintainer](https://img.shields.io/badge/GitHub-supriyasinghdev-181717?style=for-the-badge&logo=github)](https://github.com/supriyasinghdev/GFG_160)
+<br />
+
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-GFG%20160-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/batch/gfg-160-problems)
+![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Solved](https://img.shields.io/badge/Solved-1%20%2F%20160-0A66C2?style=for-the-badge&logo=icloud&logoColor=white)
+![Day](https://img.shields.io/badge/Current_Day-Day%2001-0D9488?style=for-the-badge)
+
+<br />
+
+> 🎯 **Goal:** Master Data Structures & Algorithms with daily problem-solving, optimal **C++** implementations, and clean problem notes for quick revision.
 
 </div>
 
 ---
 
-## Table of Contents
+## 📊 Challenge Progress
 
-- [About This Repository](#about-this-repository)
-- [Progress Overview](#progress-overview)
-- [Repository Structure](#repository-structure)
-- [Solved Problems Index](#solved-problems-index)
-- [Daily Notes & Walkthroughs](#daily-notes--walkthroughs)
-  - [Day 1: Second Largest](#day-1-second-largest)
-- [How to Run Locally](#how-to-run-locally)
+<div align="center">
 
----
+![GFG-160 Progress](https://progress-bar.xyz/1/?scale=160&title=Overall%20Progress&width=420&color=2F8D46&suffix=%20%2F%20160)
 
-## About This Repository
+<br /><br />
 
-This repository documents my daily journey through **GFG 160 (160 Days of Problem Solving)** on GeeksforGeeks. Every solution is structured for clarity, interview readiness, and local verification:
+| Difficulty | Solved | Status |
+| :---: | :---: | :---: |
+| 🟢 **Easy** | **1** | ![Easy](https://img.shields.io/badge/Easy-1-2ea44f?style=flat-square) |
+| 🟠 **Medium** | **0** | ![Medium](https://img.shields.io/badge/Medium-0-0D9488?style=flat-square) |
+| 🔴 **Hard** | **0** | ![Hard](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square) |
+| 🚀 **Total** | **1 / 160** | ![Completion](https://img.shields.io/badge/Completed-0.63%25-0A66C2?style=flat-square) |
 
-- **Optimal Approach First:** Focuses on achieving the best possible time and auxiliary space complexity.
-- **Standalone & Runnable:** Each `.cpp` file preserves the exact `Solution` class for GeeksforGeeks alongside a local `main()` driver with edge-case tests.
-- **Structured Notes:** Includes algorithm intuition, edge cases, dry-run trace tables, and complexity breakdowns.
+</div>
 
 ---
 
-## Progress Overview
+## 🧩 Solved Problems
 
-**Overall Completion:** `1 / 160` problems solved (`0.6%`)
-
-| Phase | Topic | Day Range | Solved | Status |
-| :--- | :--- | :---: | :---: | :--- |
-| `01` | [Arrays](./01_Arrays) | Days 1–13 | `1 / 13` | In Progress |
-| `02` | Strings | Days 14–20 | `0 / 7` | Upcoming |
-| `03` | Sorting | Days 21–27 | `0 / 7` | Upcoming |
-| `04` | Searching | Days 28–35 | `0 / 8` | Upcoming |
-| `05` | Matrix | Days 36–41 | `0 / 6` | Upcoming |
-| `06` | Hashing | Days 42–49 | `0 / 8` | Upcoming |
-| `07` | Two Pointer & Sliding Window | Days 50–61 | `0 / 12` | Upcoming |
-| `08` | Prefix Sum | Days 62–66 | `0 / 5` | Upcoming |
-| `09` | Linked Lists, Trees, Graphs, DP & More | Days 67–160 | `0 / 94` | Upcoming |
+| Day | Problem | Topic | Difficulty | Time | Space | Solution | Notes |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **01** | [Second Largest](https://www.geeksforgeeks.org/problems/second-largest3735/1) | `Arrays` | ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) | `O(n)` | `O(1)` | [![C++](https://img.shields.io/badge/Code-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](./001-second-largest/001-second-largest.cpp) | [![Notes](https://img.shields.io/badge/Docs-README-181717?style=flat-square&logo=markdown&logoColor=white)](./001-second-largest/README.md) |
 
 ---
 
-## Repository Structure
+## 🧭 Topic Roadmap
+
+| # | Topic | Solved | Status |
+| :---: | :--- | :---: | :---: |
+| 01 | **Arrays** | 1 | 🟢 In Progress |
+| 02 | **Strings** | 0 | ⚪ Upcoming |
+| 03 | **Sorting & Searching** | 0 | ⚪ Upcoming |
+| 04 | **Matrix & Hashing** | 0 | ⚪ Upcoming |
+| 05 | **Two Pointers & Prefix Sum** | 0 | ⚪ Upcoming |
+| 06 | **Linked List, Stack & Queue** | 0 | ⚪ Upcoming |
+| 07 | **Trees, Heap & Tries** | 0 | ⚪ Upcoming |
+| 08 | **Recursion, Backtracking & DP** | 0 | ⚪ Upcoming |
+| 09 | **Greedy, Graph & Bit Manipulation** | 0 | ⚪ Upcoming |
+
+---
+
+## 🗂 Repository Structure
+
+Each problem is organized in its own folder with both the **C++ solution** and a **dedicated `README.md`** containing the problem statement, examples, constraints, and expected complexities:
 
 ```text
 GFG_160/
-├── 01_Arrays/
-│   └── Day_001_Second_Largest.cpp
-└── README.md
+├── README.md
+└── 001-second-largest/
+    ├── 001-second-largest.cpp
+    └── README.md
 ```
-
-> Files are grouped by topic folder and zero-padded (`Day_001` to `Day_160`) so problems stay sorted chronologically.
 
 ---
 
-## Solved Problems Index
+<div align="center">
 
-| Day | Problem | Topic | Difficulty | Approach | Time | Space | Solution | Notes |
-| :---: | :--- | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
-| `001` | Second Largest | Arrays | Easy | Single-Pass Scan | `O(n)` | `O(1)` | [C++](./01_Arrays/Day_001_Second_Largest.cpp) | [Read](#day-1-second-largest) |
+### 🔗 Connect & Explore More
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-supriyasinghdev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/supriyasinghdev)
 
-## Daily Notes & Walkthroughs
+<br />
 
-### Day 1: Second Largest
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2f8d46&height=110&section=footer" alt="Footer Wave" />
 
-- **Topic:** Arrays
-- **Difficulty:** Easy
-- **File:** [`01_Arrays/Day_001_Second_Largest.cpp`](./01_Arrays/Day_001_Second_Largest.cpp)
-- **Method Signature:** `int getSecondLargest(vector<int> &arr)`
-
-#### Problem Summary
-
-Given an array `arr[]` of integers, find and return the **second largest distinct** element in the array. If no second largest distinct element exists (for example, when all elements are equal), return `-1`.
-
-**Examples:**
-- `arr = [12, 35, 1, 10, 34, 1]` -> `34`
-- `arr = [10, 5, 10]` -> `5`
-- `arr = [10, 10, 10]` -> `-1`
-
-#### Intuition & Approach
-
-Instead of sorting (`O(n log n)`) or scanning the array twice, we can solve this in a **single pass** by maintaining two trackers initialized to `INT_MIN`:
-- `largest` — largest value seen so far
-- `second` — largest value strictly smaller than `largest` seen so far
-
-For each element `arr[i]`:
-1. **New maximum found (`arr[i] > largest`):**
-   - Demote the previous maximum into `second` (`second = largest`), then update `largest = arr[i]`.
-2. **Candidate for second largest (`arr[i] > second && arr[i] != largest`):**
-   - The condition `arr[i] != largest` guarantees duplicates of the current maximum never overwrite `second`.
-3. **Final check:**
-   - If `second == INT_MIN`, no valid distinct second largest element was found, so return `-1`; otherwise return `second`.
-
-> **Edge-case note:** Under GeeksforGeeks constraints (`1 <= arr[i] <= 10^5`), `INT_MIN` is safely below all valid inputs and also works for general negative numbers as long as `INT_MIN` itself is not the true second-largest element.
-
-#### Step-by-Step Dry Run
-
-Input: `arr = [12, 35, 1, 10, 34, 1]` (Initial: `largest = INT_MIN`, `second = INT_MIN`)
-
-| Index (`i`) | `arr[i]` | Condition Matched | `largest` | `second` |
-| :---: | :---: | :--- | :---: | :---: |
-| `0` | `12` | `arr[i] > largest` | `12` | `INT_MIN` |
-| `1` | `35` | `arr[i] > largest` | `35` | `12` |
-| `2` | `1` | None | `35` | `12` |
-| `3` | `10` | None | `35` | `12` |
-| `4` | `34` | `arr[i] > second && arr[i] != largest` | `35` | `34` |
-| `5` | `1` | None | `35` | `34` |
-
-Result returned: `34`
-
-#### Complexity Analysis
-
-- **Time Complexity:** `O(n)` — single linear traversal over all `n` elements.
-- **Auxiliary Space:** `O(1)` — uses only two integer tracking variables.
-
-<details>
-<summary><strong>View Solution Snippet</strong></summary>
-
-```cpp
-class Solution {
-public:
-    int getSecondLargest(vector<int> &arr) {
-
-        int largest = INT_MIN;
-        int second = INT_MIN;
-
-        for (int i = 0; i < arr.size(); i++) {
-
-            if (arr[i] > largest) {
-                second = largest;
-                largest = arr[i];
-            }
-            else if (arr[i] > second && arr[i] != largest) {
-                second = arr[i];
-            }
-        }
-
-        return second == INT_MIN ? -1 : second;
-    }
-};
-```
-
-</details>
-
----
-
-## How to Run Locally
-
-Compile and execute any solution file using `g++` (C++17 or newer):
-
-**Linux / macOS / Git Bash:**
-```bash
-g++ -std=c++17 01_Arrays/Day_001_Second_Largest.cpp -o day001 && ./day001
-```
-
-**Windows (PowerShell):**
-```powershell
-g++ -std=c++17 .\01_Arrays\Day_001_Second_Largest.cpp -o day001.exe; .\day001.exe
-```
+</div>
