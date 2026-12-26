@@ -117,24 +117,35 @@ class Solution {
 
 ---
 
-## 🗂 Repository Structure
+## 💠 Repository Structure
 
-Each day gets its own clean folder containing the exact **C++ solution** and a dedicated **`README.md`** with the problem statement, examples, constraints, and expected complexities:
+<div align="center">
+  <img width="100%" src="./assets/structure.svg" alt="GFG 160 Repository Architecture" />
+</div>
 
-```text
-GFG_160/
-├── README.md
-├── assets/
-│   ├── dashboard.svg
-│   ├── footer.svg
-│   └── hero-banner.svg
-├── 001-second-largest/
-│   ├── 001-second-largest.cpp
-│   └── README.md
-└── 002-move-all-zeroes-to-end/
-    ├── 002-move-all-zeroes-to-end.cpp
-    └── README.md
-```
+<br />
+
+<table>
+  <tr>
+    <td width="33.3%" align="center">
+      <strong><code>001-second-largest/</code></strong><br />
+      <sub>Day 01 • Arrays</sub><br /><br />
+      <a href="./001-second-largest/001-second-largest.cpp"><img src="https://img.shields.io/badge/Code-C%2B%2B-10B981?style=flat-square&labelColor=0F172A" alt="Day 1 Code" /></a>
+      <a href="./001-second-largest/README.md"><img src="https://img.shields.io/badge/Docs-README-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 1 Docs" /></a>
+    </td>
+    <td width="33.3%" align="center">
+      <strong><code>002-move-all-zeroes-to-end/</code></strong><br />
+      <sub>Day 02 • Arrays</sub><br /><br />
+      <a href="./002-move-all-zeroes-to-end/002-move-all-zeroes-to-end.cpp"><img src="https://img.shields.io/badge/Code-C%2B%2B-10B981?style=flat-square&labelColor=0F172A" alt="Day 2 Code" /></a>
+      <a href="./002-move-all-zeroes-to-end/README.md"><img src="https://img.shields.io/badge/Docs-README-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 2 Docs" /></a>
+    </td>
+    <td width="33.3%" align="center">
+      <strong><code>assets/</code></strong><br />
+      <sub>Visual SVGs</sub><br /><br />
+      <a href="./assets"><img src="https://img.shields.io/badge/Browse-SVG_Assets-06B6D4?style=flat-square&labelColor=0F172A" alt="Browse SVG Assets" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="100%" role="img" aria-label="GFG 160 Repository Architecture">
+  <defs>
+    <linearGradient id="structBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="rootBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <pattern id="structGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.32" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="326" rx="18" fill="url(#structBg)" />
+  <rect width="1200" height="326" rx="18" fill="url(#structGrid)" />
+  <rect x="1" y="1" width="1198" height="324" rx="17" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Top Header -->
+  <text x="36" y="34" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">REPOSITORY ARCHITECTURE</text>
+  <rect x="978" y="16" width="186" height="26" rx="13" fill="#064E3B" fill-opacity="0.4" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+  <text x="1071" y="33" text-anchor="middle" fill="#6EE7B7" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Modular • 1 Folder / Day</text>
+
+  <!-- Root Node: GFG_160/ -->
+  <rect x="420" y="54" width="360" height="60" rx="12" fill="#111827" stroke="#334155" stroke-width="1.3" />
+  <rect x="420" y="54" width="360" height="4" rx="2" fill="url(#rootBar)" />
+  <!-- Crisp Vector Repo Icon -->
+  <path d="M444 77c0-1.65 1.35-3 3-3h6l2.2 2.4h9.8c1.65 0 3 1.35 3 3v12.6c0 1.65-1.35 3-3 3h-18c-1.65 0-3-1.35-3-3V77z" fill="#10B981" fill-opacity="0.22" stroke="#34D399" stroke-width="1.5" />
+  <text x="478" y="90" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">GFG_160/</text>
+  <rect x="634" y="72" width="128" height="26" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+  <circle cx="649" cy="85" r="3.5" fill="#38BDF8" />
+  <text x="660" y="89" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">README.md</text>
+
+  <!-- Tree Connector Lines -->
+  <line x1="600" y1="114" x2="600" y2="136" stroke="#334155" stroke-width="1.8" />
+  <line x1="176" y1="136" x2="1024" y2="136" stroke="#334155" stroke-width="1.8" />
+  <line x1="176" y1="136" x2="176" y2="160" stroke="#06B6D4" stroke-width="1.8" />
+  <line x1="459" y1="136" x2="459" y2="160" stroke="#10B981" stroke-width="1.8" />
+  <line x1="742" y1="136" x2="742" y2="160" stroke="#10B981" stroke-width="1.8" />
+  <line x1="1024" y1="136" x2="1024" y2="160" stroke="#334155" stroke-width="1.8" stroke-dasharray="4 3" />
+
+  <!-- Connector Nodes -->
+  <circle cx="176" cy="160" r="3.5" fill="#06B6D4" />
+  <circle cx="459" cy="160" r="3.5" fill="#10B981" />
+  <circle cx="742" cy="160" r="3.5" fill="#10B981" />
+  <circle cx="1024" cy="160" r="3.5" fill="#475569" />
+
+  <!-- Card 1: assets/ -->
+  <rect x="46" y="160" width="259" height="140" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="46" y="160" width="259" height="4" rx="2" fill="#06B6D4" />
+  <text x="64" y="188" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">assets/</text>
+  <text x="64" y="206" fill="#38BDF8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">SVG Visual Components</text>
+  <line x1="64" y1="216" x2="287" y2="216" stroke="#1E293B" stroke-width="1" />
+  <circle cx="70" cy="234" r="2.5" fill="#38BDF8" />
+  <text x="81" y="238" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">hero-banner.svg</text>
+  <circle cx="70" cy="253" r="2.5" fill="#38BDF8" />
+  <text x="81" y="257" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">dashboard.svg</text>
+  <circle cx="70" cy="272" r="2.5" fill="#38BDF8" />
+  <text x="81" y="276" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">structure.svg</text>
+  <circle cx="70" cy="291" r="2.5" fill="#38BDF8" />
+  <text x="81" y="295" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">footer.svg</text>
+
+  <!-- Card 2: 001-second-largest/ -->
+  <rect x="329" y="160" width="259" height="140" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="329" y="160" width="259" height="4" rx="2" fill="#10B981" />
+  <text x="347" y="188" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">001-second-largest/</text>
+  <text x="347" y="206" fill="#34D399" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Day 01 • Arrays • Easy</text>
+  <line x1="347" y1="216" x2="570" y2="216" stroke="#1E293B" stroke-width="1" />
+  <rect x="347" y="226" width="223" height="28" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
+  <circle cx="361" cy="240" r="3" fill="#38BDF8" />
+  <text x="371" y="244" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2">001-second-largest.cpp</text>
+  <rect x="347" y="261" width="223" height="28" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
+  <circle cx="361" cy="275" r="3" fill="#94A3B8" />
+  <text x="371" y="279" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2">README.md</text>
+
+  <!-- Card 3: 002-move-all-zeroes-to-end/ -->
+  <rect x="612" y="160" width="259" height="140" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="612" y="160" width="259" height="4" rx="2" fill="#10B981" />
+  <text x="630" y="188" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" font-weight="700">002-move-all-zeroes-to-end/</text>
+  <text x="630" y="206" fill="#34D399" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Day 02 • Arrays • Easy</text>
+  <line x1="630" y1="216" x2="853" y2="216" stroke="#1E293B" stroke-width="1" />
+  <rect x="630" y="226" width="223" height="28" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
+  <circle cx="644" cy="240" r="3" fill="#38BDF8" />
+  <text x="654" y="244" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6">002-move-all-zeroes-to-end.cpp</text>
+  <rect x="630" y="261" width="223" height="28" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
+  <circle cx="644" cy="275" r="3" fill="#94A3B8" />
+  <text x="654" y="279" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2">README.md</text>
+
+  <!-- Card 4: Future Days -->
+  <rect x="895" y="160" width="259" height="140" rx="12" fill="#0B1120" fill-opacity="0.7" stroke="#334155" stroke-width="1.3" stroke-dasharray="5 4" />
+  <text x="913" y="188" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">003 – 160-*/</text>
+  <text x="913" y="206" fill="#64748B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">158 Upcoming Days</text>
+  <line x1="913" y1="216" x2="1136" y2="216" stroke="#1E293B" stroke-width="1" />
+  <rect x="913" y="226" width="223" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="927" y="244" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2">NNN-problem-slug.cpp</text>
+  <rect x="913" y="261" width="223" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="927" y="279" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2">README.md</text>
+</svg>
