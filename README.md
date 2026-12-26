@@ -10,14 +10,14 @@
 <p>
   <a href="https://www.geeksforgeeks.org/batch/gfg-160-problems"><img src="https://img.shields.io/badge/GFG_160-Challenge-10B981?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0F172A" alt="GFG 160" /></a>
   <a href="#-solved-problems"><img src="https://img.shields.io/badge/Language-C%2B%2B-38BDF8?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=0F172A" alt="C++" /></a>
-  <a href="#-dashboard"><img src="https://img.shields.io/badge/Solved-1%20%2F%20160-06B6D4?style=for-the-badge&labelColor=0F172A" alt="Solved 1/160" /></a>
+  <a href="#-dashboard"><img src="https://img.shields.io/badge/Solved-2%20%2F%20160-06B6D4?style=for-the-badge&labelColor=0F172A" alt="Solved 2/160" /></a>
   <a href="https://github.com/supriyasinghdev/GFG_160/commits/main"><img src="https://img.shields.io/github/last-commit/supriyasinghdev/GFG_160?style=for-the-badge&color=8B5CF6&labelColor=0F172A" alt="Last Commit" /></a>
   <a href="https://github.com/supriyasinghdev/GFG_160/stargazers"><img src="https://img.shields.io/github/stars/supriyasinghdev/GFG_160?style=for-the-badge&color=F59E0B&labelColor=0F172A" alt="Stars" /></a>
 </p>
 
 <p>
   <a href="#-dashboard"><code>Dashboard</code></a> •
-  <a href="#-day-01-spotlight"><code>Latest Problem</code></a> •
+  <a href="#-day-02-spotlight"><code>Latest Problem</code></a> •
   <a href="#-solved-problems"><code>Solved Index</code></a> •
   <a href="#-topic-roadmap"><code>Roadmap</code></a> •
   <a href="#-repository-structure"><code>Structure</code></a>
@@ -35,30 +35,30 @@
 
 ---
 
-## ⚡ Day 01 Spotlight
+## ⚡ Day 02 Spotlight
 
 <table>
   <tr>
     <td width="62%" valign="top">
-      <h3>01. <a href="https://www.geeksforgeeks.org/problems/second-largest3735/1">Second Largest</a></h3>
+      <h3>02. <a href="https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1">Move All Zeroes to End</a></h3>
       <p>
         <img src="https://img.shields.io/badge/Topic-Arrays-0EA5E9?style=flat-square&labelColor=0F172A" alt="Arrays" />
         <img src="https://img.shields.io/badge/Difficulty-Easy-10B981?style=flat-square&labelColor=0F172A" alt="Easy" />
         <img src="https://img.shields.io/badge/Time-O(n)-8B5CF6?style=flat-square&labelColor=0F172A" alt="Time O(n)" />
         <img src="https://img.shields.io/badge/Space-O(1)-06B6D4?style=flat-square&labelColor=0F172A" alt="Space O(1)" />
       </p>
-      <p><strong>Key Idea:</strong> Maintain <code>largest</code> and <code>second</code> initialized to <code>-1</code> in a single linear pass, updating <code>second</code> only when an element beats it without duplicating <code>largest</code>.</p>
+      <p><strong>Key Idea:</strong> Maintain a write pointer <code>j</code> for the next non-zero position and swap every non-zero element <code>arr[i]</code> with <code>arr[j]</code> in-place to preserve relative order.</p>
       <p>
-        <a href="./001-second-largest/001-second-largest.cpp"><img src="https://img.shields.io/badge/View_C%2B%2B_Solution-10B981?style=for-the-badge&logo=cplusplus&logoColor=white" alt="View C++ Solution" /></a>
-        <a href="./001-second-largest/README.md"><img src="https://img.shields.io/badge/Problem_Notes-1E293B?style=for-the-badge&logo=markdown&logoColor=white" alt="Problem Notes" /></a>
+        <a href="./002-move-all-zeroes-to-end/002-move-all-zeroes-to-end.cpp"><img src="https://img.shields.io/badge/View_C%2B%2B_Solution-10B981?style=for-the-badge&logo=cplusplus&logoColor=white" alt="View C++ Solution" /></a>
+        <a href="./002-move-all-zeroes-to-end/README.md"><img src="https://img.shields.io/badge/Problem_Notes-1E293B?style=for-the-badge&logo=markdown&logoColor=white" alt="Problem Notes" /></a>
       </p>
     </td>
     <td width="38%" valign="top">
       <p><strong>Quick Complexity &amp; Trace</strong></p>
       <ul>
-        <li><strong>Input:</strong> <code>[12, 35, 1, 10, 34, 1]</code></li>
-        <li><strong>Output:</strong> <code>34</code></li>
-        <li><strong>Fallback:</strong> <code>-1</code> when all equal</li>
+        <li><strong>Input:</strong> <code>[1, 2, 0, 4, 3, 0, 5, 0]</code></li>
+        <li><strong>Output:</strong> <code>[1, 2, 4, 3, 5, 0, 0, 0]</code></li>
+        <li><strong>In-Place:</strong> Preserves non-zero order</li>
         <li><strong>Passes:</strong> Single traversal</li>
       </ul>
     </td>
@@ -66,27 +66,26 @@
 </table>
 
 <details>
-<summary><strong>Preview C++ Code — <code>001-second-largest.cpp</code></strong></summary>
+<summary><strong>Preview C++ Code — <code>002-move-all-zeroes-to-end.cpp</code></strong></summary>
 
 ```cpp
 class Solution {
   public:
-    int getSecondLargest(vector<int> &arr) {
-
-            int largest = -1, second = -1;
-
-            for(int i = 0; i < arr.size(); i++) {
-                if(arr[i] > largest) {
-                    second = largest;
-                    largest = arr[i];
-                }
-                else if(arr[i] > second && arr[i] != largest) {
-                    second = arr[i];
-                }
-            }
-        return second;
-        }
-    };
+    void pushZerosToEnd(vector<int>& arr) 
+    {
+      int j = 0; 
+      
+      for (int i = 0; i < arr .size();
+      i++) {
+          
+          if(arr[i] != 0) {
+              swap(arr[i], arr[j]);
+              j++;
+          }
+      }
+        
+    }
+};
 ```
 
 </details>
@@ -98,6 +97,7 @@ class Solution {
 | Day | Problem | Topic | Difficulty | Approach | Time | Space | Code | Notes |
 | :---: | :--- | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
 | **`001`** | [Second Largest](https://www.geeksforgeeks.org/problems/second-largest3735/1) | `Arrays` | ![Easy](https://img.shields.io/badge/Easy-10B981?style=flat-square&labelColor=0F172A) | Single-Pass Two-Tracker Scan | `O(n)` | `O(1)` | [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](./001-second-largest/001-second-largest.cpp) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./001-second-largest/README.md) |
+| **`002`** | [Move All Zeroes to End](https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1) | `Arrays` | ![Easy](https://img.shields.io/badge/Easy-10B981?style=flat-square&labelColor=0F172A) | Two-Pointer In-Place Swap | `O(n)` | `O(1)` | [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](./002-move-all-zeroes-to-end/002-move-all-zeroes-to-end.cpp) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./002-move-all-zeroes-to-end/README.md) |
 
 ---
 
@@ -105,7 +105,7 @@ class Solution {
 
 | Phase | Topic | Days | Solved | Progress | Status |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| `01` | **Arrays** | 1 – 13 | `1 / 13` | `▓░░░░░░░░░` `7.7%` | ![Active](https://img.shields.io/badge/In_Progress-10B981?style=flat-square&labelColor=0F172A) |
+| `01` | **Arrays** | 1 – 13 | `2 / 13` | `▓▓░░░░░░░░` `15.4%` | ![Active](https://img.shields.io/badge/In_Progress-10B981?style=flat-square&labelColor=0F172A) |
 | `02` | **Strings** | 14 – 20 | `0 / 7` | `░░░░░░░░░░` `0.0%` | ![Queued](https://img.shields.io/badge/Upcoming-334155?style=flat-square&labelColor=0F172A) |
 | `03` | **Sorting** | 21 – 27 | `0 / 7` | `░░░░░░░░░░` `0.0%` | ![Queued](https://img.shields.io/badge/Upcoming-334155?style=flat-square&labelColor=0F172A) |
 | `04` | **Searching** | 28 – 35 | `0 / 8` | `░░░░░░░░░░` `0.0%` | ![Queued](https://img.shields.io/badge/Upcoming-334155?style=flat-square&labelColor=0F172A) |
@@ -128,8 +128,11 @@ GFG_160/
 │   ├── dashboard.svg
 │   ├── footer.svg
 │   └── hero-banner.svg
-└── 001-second-largest/
-    ├── 001-second-largest.cpp
+├── 001-second-largest/
+│   ├── 001-second-largest.cpp
+│   └── README.md
+└── 002-move-all-zeroes-to-end/
+    ├── 002-move-all-zeroes-to-end.cpp
     └── README.md
 ```
 
