@@ -27,14 +27,14 @@
 <p><strong>Constraints:</strong></p>
 
 <ul>
-	<li><code>1 &le; arr.size() &le; 10<sup>5</sup></code></li>
-	<li><code>0 &le; arr[i] &le; 10<sup>5</sup></code></li>
+  <li><code>1 &le; arr.size() &le; 10<sup>5</sup></code></li>
+  <li><code>0 &le; arr[i] &le; 10<sup>5</sup></code></li>
 </ul>
 
 <p>&nbsp;</p>
 <p><strong>Expected Complexities:</strong></p>
 
 <ul>
-	<li><strong>Time Complexity:</strong> <code>O(n)</code></li>
-	<li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
+  <li><strong>Time Complexity:</strong> <code>O(n)</code></li>
+  <li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
 </ul>
