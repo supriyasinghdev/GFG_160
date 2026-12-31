@@ -10,7 +10,7 @@
 <p>
   <a href="https://www.geeksforgeeks.org/batch/gfg-160-problems"><img src="https://img.shields.io/badge/GFG_160-Challenge-10B981?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0F172A" alt="GFG 160" /></a>
   <a href="#-solved-problems"><img src="https://img.shields.io/badge/Languages-C%2B%2B_%26_Java-38BDF8?style=for-the-badge&labelColor=0F172A" alt="C++ and Java" /></a>
-  <a href="#-dashboard"><img src="https://img.shields.io/badge/Solved-6%20%2F%20160-06B6D4?style=for-the-badge&labelColor=0F172A" alt="Solved 6/160" /></a>
+  <a href="#-dashboard"><img src="https://img.shields.io/badge/Solved-7%20%2F%20160-06B6D4?style=for-the-badge&labelColor=0F172A" alt="Solved 7/160" /></a>
   <a href="https://github.com/supriyasinghdev/GFG_160/commits/main"><img src="https://img.shields.io/github/last-commit/supriyasinghdev/GFG_160?style=for-the-badge&color=8B5CF6&labelColor=0F172A" alt="Last Commit" /></a>
   <a href="https://github.com/supriyasinghdev/GFG_160/stargazers"><img src="https://img.shields.io/github/stars/supriyasinghdev/GFG_160?style=for-the-badge&color=F59E0B&labelColor=0F172A" alt="Stars" /></a>
 </p>
@@ -18,7 +18,7 @@
 <p>
   <a href="#-about"><code>About</code></a> •
   <a href="#-dashboard"><code>Dashboard</code></a> •
-  <a href="#-day-06-spotlight"><code>Latest Problem</code></a> •
+  <a href="#-day-07-spotlight"><code>Latest Problem</code></a> •
   <a href="#-solved-problems"><code>Solved Index</code></a> •
   <a href="#-topic-roadmap"><code>Roadmap</code></a> •
   <a href="#-repository-structure"><code>Structure</code></a>
@@ -59,12 +59,12 @@ A structured daily log of **GeeksforGeeks GFG 160 — 160 Days of Problem Solvin
 
 ---
 
-## ⚡ Day 06 Spotlight
+## ⚡ Day 07 Spotlight
 
 <table>
   <tr>
     <td width="62%" valign="top">
-      <h3>06. <a href="https://www.geeksforgeeks.org/problems/majority-vote/1">Majority Element II</a></h3>
+      <h3>07. <a href="https://www.geeksforgeeks.org/problems/stock-buy-and-sell2615/1">Stock Buy and Sell – Multiple Transaction Allowed</a></h3>
       <p>
         <img src="https://img.shields.io/badge/Topic-Arrays-0EA5E9?style=flat-square&labelColor=0F172A" alt="Arrays" />
         <img src="https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=flat-square&labelColor=0F172A" alt="Medium" />
@@ -72,64 +72,39 @@ A structured daily log of **GeeksforGeeks GFG 160 — 160 Days of Problem Solvin
         <img src="https://img.shields.io/badge/Time-O(n)-8B5CF6?style=flat-square&labelColor=0F172A" alt="Time O(n)" />
         <img src="https://img.shields.io/badge/Space-O(1)-06B6D4?style=flat-square&labelColor=0F172A" alt="Space O(1)" />
       </p>
-      <p><strong>Key Idea:</strong> Apply the extended Boyer–Moore Voting Algorithm with two candidate slots (<code>num1</code>, <code>num2</code>) and verify frequencies in a second pass to collect elements appearing more than <code>n / 3</code> times.</p>
+      <p><strong>Key Idea:</strong> Accumulate every positive day-over-day price gain (<code>prices[i] - prices[i - 1]</code>) in a single greedy pass to capture all profitable upward slopes.</p>
       <p>
-        <a href="./006-majority-element-ii/006-majority-element-ii.java"><img src="https://img.shields.io/badge/View_Java_Solution-F59E0B?style=for-the-badge&logo=openjdk&logoColor=white" alt="View Java Solution" /></a>
-        <a href="./006-majority-element-ii/README.md"><img src="https://img.shields.io/badge/Problem_Notes-1E293B?style=for-the-badge&logo=markdown&logoColor=white" alt="Problem Notes" /></a>
+        <a href="./007-stock-buy-and-sell-multiple/007-stock-buy-and-sell-multiple.java"><img src="https://img.shields.io/badge/View_Java_Solution-F59E0B?style=for-the-badge&logo=openjdk&logoColor=white" alt="View Java Solution" /></a>
+        <a href="./007-stock-buy-and-sell-multiple/README.md"><img src="https://img.shields.io/badge/Problem_Notes-1E293B?style=for-the-badge&logo=markdown&logoColor=white" alt="Problem Notes" /></a>
       </p>
     </td>
     <td width="38%" valign="top">
       <p><strong>Quick Complexity &amp; Trace</strong></p>
       <ul>
-        <li><strong>Input:</strong> <code>[2, 2, 3, 1, 3, 2, 1, 1]</code></li>
-        <li><strong>Output:</strong> <code>[1, 2]</code></li>
-        <li><strong>Algorithm:</strong> Boyer–Moore Majority Vote</li>
-        <li><strong>Passes:</strong> Two linear scans (sorted output)</li>
+        <li><strong>Input:</strong> <code>[100, 180, 260, 310, 40, 535, 695]</code></li>
+        <li><strong>Output:</strong> <code>865</code></li>
+        <li><strong>Strategy:</strong> Greedy upward delta sum</li>
+        <li><strong>Passes:</strong> Single linear scan</li>
       </ul>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>Preview Java Code — <code>006-majority-element-ii.java</code></strong></summary>
+<summary><strong>Preview Java Code — <code>007-stock-buy-and-sell-multiple.java</code></strong></summary>
 
 ```java
 class Solution {
-    public ArrayList<Integer> findMajority(int[] arr) {
-        ArrayList<Integer> ans = new
-        ArrayList<>();
-        int n = arr.length;
-        int count1 = 0, count2 = 0;
-        int num1 = 0, num2 = 0;
+    public int maxProfit(int[] prices) {
+        int profit = 0;
 
-        for(int num : arr) {
-            if(num == num1) {
-                count1++;
-            } else if(num == num2) {
-                count2++;
-            } else if(count1 == 0) {
-                num1 = num;
-                count1 = 1;
-            } else if(count2 == 0) {
-                num2 = num;
-                count2 = 1;
-            } else {
-                count1--;
-                count2--;
+        for (int i = 1; i < prices.length; i++) {
+            if (prices[i] > prices[i - 1]) {
+                profit += prices[i] - prices[i - 1];
             }
         }
-        count1 = 0;
-        count2 = 0;
-        for(int num : arr) {
-            if (num == num1) count1++;
-            else if(num == num2) count2++;
-        }
-        if(count1 > n / 3)
-        ans.add(num1);
-        if(count2 > n / 3)
-        ans.add(num2);
-        Collections.sort(ans);
-        return ans;
+
+        return profit;
     }
 }
 ```
@@ -148,6 +123,7 @@ class Solution {
 | **`004`** | [Rotate Array](https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1) | `Arrays` | ![Medium](https://img.shields.io/badge/Medium-F59E0B?style=flat-square&labelColor=0F172A) | Reversal Algorithm (3 Reverses) | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./004-rotate-array/004-rotate-array.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./004-rotate-array/README.md) |
 | **`005`** | [Next Permutation](https://www.geeksforgeeks.org/problems/next-permutation5226/1) | `Arrays` | ![Medium](https://img.shields.io/badge/Medium-F59E0B?style=flat-square&labelColor=0F172A) | Pivot Swap &amp; Suffix Reverse | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./005-next-permutation/005-next-permutation.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./005-next-permutation/README.md) |
 | **`006`** | [Majority Element II](https://www.geeksforgeeks.org/problems/majority-vote/1) | `Arrays` | ![Medium](https://img.shields.io/badge/Medium-F59E0B?style=flat-square&labelColor=0F172A) | Extended Boyer–Moore Voting | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./006-majority-element-ii/006-majority-element-ii.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./006-majority-element-ii/README.md) |
+| **`007`** | [Stock Buy and Sell – Multiple Transaction Allowed](https://www.geeksforgeeks.org/problems/stock-buy-and-sell2615/1) | `Arrays` | ![Medium](https://img.shields.io/badge/Medium-F59E0B?style=flat-square&labelColor=0F172A) | Greedy Upward Slope Sum | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./007-stock-buy-and-sell-multiple/007-stock-buy-and-sell-multiple.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./007-stock-buy-and-sell-multiple/README.md) |
 
 ---
 
@@ -155,7 +131,7 @@ class Solution {
 
 | Phase | Topic | Days | Solved | Progress | Status |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| `01` | **Arrays** | 1 – 13 | `6 / 13` | `▓▓▓▓▓░░░░░` `46.2%` | ![Active](https://img.shields.io/badge/In_Progress-10B981?style=flat-square&labelColor=0F172A) |
+| `01` | **Arrays** | 1 – 13 | `7 / 13` | `▓▓▓▓▓░░░░░` `53.8%` | ![Active](https://img.shields.io/badge/In_Progress-10B981?style=flat-square&labelColor=0F172A) |
 | `02` | **Strings** | 14 – 20 | `0 / 7` | `░░░░░░░░░░` `0.0%` | ![Queued](https://img.shields.io/badge/Upcoming-334155?style=flat-square&labelColor=0F172A) |
 | `03` | **Sorting** | 21 – 27 | `0 / 7` | `░░░░░░░░░░` `0.0%` | ![Queued](https://img.shields.io/badge/Upcoming-334155?style=flat-square&labelColor=0F172A) |
 | `04` | **Searching** | 28 – 35 | `0 / 8` | `░░░░░░░░░░` `0.0%` | ![Queued](https://img.shields.io/badge/Upcoming-334155?style=flat-square&labelColor=0F172A) |
@@ -219,7 +195,13 @@ class Solution {
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
+    <td width="50%" align="center">
+      <strong><code>007-stock-buy-and-sell-multiple/</code></strong><br />
+      <sub>Day 07 • Arrays • Java</sub><br /><br />
+      <a href="./007-stock-buy-and-sell-multiple/007-stock-buy-and-sell-multiple.java"><img src="https://img.shields.io/badge/Code-Java-F59E0B?style=flat-square&labelColor=0F172A" alt="Day 7 Code" /></a>
+      <a href="./007-stock-buy-and-sell-multiple/README.md"><img src="https://img.shields.io/badge/Docs-README-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 7 Docs" /></a>
+    </td>
+    <td width="50%" align="center">
       <strong><code>assets/</code></strong><br />
       <sub>Visual SVGs</sub><br /><br />
       <a href="./assets"><img src="https://img.shields.io/badge/Browse-SVG_Assets-06B6D4?style=flat-square&labelColor=0F172A" alt="Browse SVG Assets" /></a>
