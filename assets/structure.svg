@@ -148,16 +148,16 @@
   <circle cx="330" cy="579" r="3" fill="#94A3B8" />
   <text x="340" y="583" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8">README.md</text>
 
-  <!-- Card 8 (Row 4 Right): 006-stock-buy-and-sell-one-transaction/ -->
+  <!-- Card 8 (Row 4 Right): 006-majority-element-ii/ -->
   <rect x="630" y="510" width="524" height="104" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
   <rect x="630" y="510" width="524" height="4" rx="2" fill="#F59E0B" />
-  <text x="650" y="538" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">006-stock-buy-and-sell-one-transaction/</text>
-  <text x="1134" y="538" text-anchor="end" fill="#FBBF24" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Day 06 • Arrays • Easy • Java</text>
+  <text x="650" y="538" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">006-majority-element-ii/</text>
+  <text x="1134" y="538" text-anchor="end" fill="#FBBF24" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Day 06 • Arrays • Medium • Java</text>
   <line x1="650" y1="550" x2="1134" y2="550" stroke="#1E293B" stroke-width="1" />
-  <rect x="650" y="562" width="344" height="34" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
+  <rect x="650" y="562" width="234" height="34" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
   <circle cx="664" cy="579" r="3" fill="#F59E0B" />
-  <text x="674" y="583" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2">006-stock-buy-and-sell-one-transaction.java</text>
-  <rect x="1008" y="562" width="126" height="34" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
-  <circle cx="1022" cy="579" r="3" fill="#94A3B8" />
-  <text x="1032" y="583" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8">README.md</text>
+  <text x="674" y="583" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8">006-majority-element-ii.java</text>
+  <rect x="900" y="562" width="234" height="34" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
+  <circle cx="914" cy="579" r="3" fill="#94A3B8" />
+  <text x="924" y="583" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8">README.md</text>
 </svg>

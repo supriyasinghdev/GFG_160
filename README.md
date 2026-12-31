@@ -40,54 +40,72 @@
 <table>
   <tr>
     <td width="62%" valign="top">
-      <h3>06. <a href="https://www.geeksforgeeks.org/problems/buy-stock-2/1">Stock Buy and Sell – Max one Transaction Allowed</a></h3>
+      <h3>06. <a href="https://www.geeksforgeeks.org/problems/majority-vote/1">Majority Element II</a></h3>
       <p>
         <img src="https://img.shields.io/badge/Topic-Arrays-0EA5E9?style=flat-square&labelColor=0F172A" alt="Arrays" />
-        <img src="https://img.shields.io/badge/Difficulty-Easy-10B981?style=flat-square&labelColor=0F172A" alt="Easy" />
+        <img src="https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=flat-square&labelColor=0F172A" alt="Medium" />
         <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square&labelColor=0F172A" alt="Java" />
         <img src="https://img.shields.io/badge/Time-O(n)-8B5CF6?style=flat-square&labelColor=0F172A" alt="Time O(n)" />
         <img src="https://img.shields.io/badge/Space-O(1)-06B6D4?style=flat-square&labelColor=0F172A" alt="Space O(1)" />
       </p>
-      <p><strong>Key Idea:</strong> Track the minimum buying price <code>minPrice</code> encountered so far in a single pass, and update <code>maxProfit</code> with <code>prices[i] - minPrice</code> at each day.</p>
+      <p><strong>Key Idea:</strong> Apply the extended Boyer–Moore Voting Algorithm with two candidate slots (<code>num1</code>, <code>num2</code>) and verify frequencies in a second pass to collect elements appearing more than <code>n / 3</code> times.</p>
       <p>
-        <a href="./006-stock-buy-and-sell-one-transaction/006-stock-buy-and-sell-one-transaction.java"><img src="https://img.shields.io/badge/View_Java_Solution-F59E0B?style=for-the-badge&logo=openjdk&logoColor=white" alt="View Java Solution" /></a>
-        <a href="./006-stock-buy-and-sell-one-transaction/README.md"><img src="https://img.shields.io/badge/Problem_Notes-1E293B?style=for-the-badge&logo=markdown&logoColor=white" alt="Problem Notes" /></a>
+        <a href="./006-majority-element-ii/006-majority-element-ii.java"><img src="https://img.shields.io/badge/View_Java_Solution-F59E0B?style=for-the-badge&logo=openjdk&logoColor=white" alt="View Java Solution" /></a>
+        <a href="./006-majority-element-ii/README.md"><img src="https://img.shields.io/badge/Problem_Notes-1E293B?style=for-the-badge&logo=markdown&logoColor=white" alt="Problem Notes" /></a>
       </p>
     </td>
     <td width="38%" valign="top">
       <p><strong>Quick Complexity &amp; Trace</strong></p>
       <ul>
-        <li><strong>Input:</strong> <code>[7, 10, 1, 3, 6, 9, 2]</code></li>
-        <li><strong>Output:</strong> <code>8</code></li>
-        <li><strong>Constraint:</strong> Buy before sell (&le; 1 tx)</li>
-        <li><strong>Passes:</strong> Single linear scan</li>
+        <li><strong>Input:</strong> <code>[2, 2, 3, 1, 3, 2, 1, 1]</code></li>
+        <li><strong>Output:</strong> <code>[1, 2]</code></li>
+        <li><strong>Algorithm:</strong> Boyer–Moore Majority Vote</li>
+        <li><strong>Passes:</strong> Two linear scans (sorted output)</li>
       </ul>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>Preview Java Code — <code>006-stock-buy-and-sell-one-transaction.java</code></strong></summary>
+<summary><strong>Preview Java Code — <code>006-majority-element-ii.java</code></strong></summary>
 
 ```java
 class Solution {
-    public int maxProfit(int[] prices) {
-        // Code here
-        if(prices == null || prices.length < 2){
-            return 0;
+    public ArrayList<Integer> findMajority(int[] arr) {
+        ArrayList<Integer> ans = new
+        ArrayList<>();
+        int n = arr.length;
+        int count1 = 0, count2 = 0;
+        int num1 = 0, num2 = 0;
+
+        for(int num : arr) {
+            if(num == num1) {
+                count1++;
+            } else if(num == num2) {
+                count2++;
+            } else if(count1 == 0) {
+                num1 = num;
+                count1 = 1;
+            } else if(count2 == 0) {
+                num2 = num;
+                count2 = 1;
+            } else {
+                count1--;
+                count2--;
+            }
         }
-
-        int minPrice = prices[0];
-        int maxProfit = 0;
-
-        for(int i = 1; i < prices.length; i++){
-            int currentProfit = prices[i] - minPrice;
-
-            maxProfit = Math.max(maxProfit, currentProfit);
-
-            minPrice = Math.min(minPrice, prices[i]);
+        count1 = 0;
+        count2 = 0;
+        for(int num : arr) {
+            if (num == num1) count1++;
+            else if(num == num2) count2++;
         }
-        return maxProfit;
+        if(count1 > n / 3)
+        ans.add(num1);
+        if(count2 > n / 3)
+        ans.add(num2);
+        Collections.sort(ans);
+        return ans;
     }
 }
 ```
@@ -105,7 +123,7 @@ class Solution {
 | **`003`** | [Reverse an Array](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | `Arrays` | ![Easy](https://img.shields.io/badge/Easy-10B981?style=flat-square&labelColor=0F172A) | Two-Pointer In-Place Swap | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./003-reverse-an-array/003-reverse-an-array.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./003-reverse-an-array/README.md) |
 | **`004`** | [Rotate Array](https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1) | `Arrays` | ![Medium](https://img.shields.io/badge/Medium-F59E0B?style=flat-square&labelColor=0F172A) | Reversal Algorithm (3 Reverses) | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./004-rotate-array/004-rotate-array.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./004-rotate-array/README.md) |
 | **`005`** | [Next Permutation](https://www.geeksforgeeks.org/problems/next-permutation5226/1) | `Arrays` | ![Medium](https://img.shields.io/badge/Medium-F59E0B?style=flat-square&labelColor=0F172A) | Pivot Swap &amp; Suffix Reverse | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./005-next-permutation/005-next-permutation.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./005-next-permutation/README.md) |
-| **`006`** | [Stock Buy and Sell – Max one Transaction Allowed](https://www.geeksforgeeks.org/problems/buy-stock-2/1) | `Arrays` | ![Easy](https://img.shields.io/badge/Easy-10B981?style=flat-square&labelColor=0F172A) | Single-Pass Min Price Tracker | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./006-stock-buy-and-sell-one-transaction/006-stock-buy-and-sell-one-transaction.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./006-stock-buy-and-sell-one-transaction/README.md) |
+| **`006`** | [Majority Element II](https://www.geeksforgeeks.org/problems/majority-vote/1) | `Arrays` | ![Medium](https://img.shields.io/badge/Medium-F59E0B?style=flat-square&labelColor=0F172A) | Extended Boyer–Moore Voting | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./006-majority-element-ii/006-majority-element-ii.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./006-majority-element-ii/README.md) |
 
 ---
 
@@ -170,10 +188,10 @@ class Solution {
       <a href="./005-next-permutation/README.md"><img src="https://img.shields.io/badge/Docs-README-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 5 Docs" /></a>
     </td>
     <td width="50%" align="center">
-      <strong><code>006-stock-buy-and-sell-one-transaction/</code></strong><br />
+      <strong><code>006-majority-element-ii/</code></strong><br />
       <sub>Day 06 • Arrays • Java</sub><br /><br />
-      <a href="./006-stock-buy-and-sell-one-transaction/006-stock-buy-and-sell-one-transaction.java"><img src="https://img.shields.io/badge/Code-Java-F59E0B?style=flat-square&labelColor=0F172A" alt="Day 6 Code" /></a>
-      <a href="./006-stock-buy-and-sell-one-transaction/README.md"><img src="https://img.shields.io/badge/Docs-README-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 6 Docs" /></a>
+      <a href="./006-majority-element-ii/006-majority-element-ii.java"><img src="https://img.shields.io/badge/Code-Java-F59E0B?style=flat-square&labelColor=0F172A" alt="Day 6 Code" /></a>
+      <a href="./006-majority-element-ii/README.md"><img src="https://img.shields.io/badge/Docs-README-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 6 Docs" /></a>
     </td>
   </tr>
   <tr>
