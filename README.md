@@ -16,6 +16,7 @@
 </p>
 
 <p>
+  <a href="#-about"><code>About</code></a> •
   <a href="#-dashboard"><code>Dashboard</code></a> •
   <a href="#-day-06-spotlight"><code>Latest Problem</code></a> •
   <a href="#-solved-problems"><code>Solved Index</code></a> •
@@ -24,6 +25,29 @@
 </p>
 
 </div>
+
+---
+
+## 📌 About
+
+A structured daily log of **GeeksforGeeks GFG 160 — 160 Days of Problem Solving**, documenting optimal solutions in **C++** and **Java** with time/space complexity breakdowns and clean revision notes.
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <strong>🎯 Daily Consistency</strong><br />
+      <sub>One dedicated folder per day (<code>001</code>–<code>160</code>) tracking steady progress across core DSA patterns.</sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <strong>⚡ Optimal Solutions</strong><br />
+      <sub>Focuses on optimal time and auxiliary space complexity (two-pointer, reversal, Boyer–Moore voting, and more).</sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <strong>📝 Revision Notes</strong><br />
+      <sub>Every folder pairs the solution file (<code>.cpp</code> / <code>.java</code>) with a clean <code>README.md</code> containing examples and constraints.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
