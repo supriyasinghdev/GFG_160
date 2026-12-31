@@ -10,14 +10,14 @@
 <p>
   <a href="https://www.geeksforgeeks.org/batch/gfg-160-problems"><img src="https://img.shields.io/badge/GFG_160-Challenge-10B981?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0F172A" alt="GFG 160" /></a>
   <a href="#-solved-problems"><img src="https://img.shields.io/badge/Languages-C%2B%2B_%26_Java-38BDF8?style=for-the-badge&labelColor=0F172A" alt="C++ and Java" /></a>
-  <a href="#-dashboard"><img src="https://img.shields.io/badge/Solved-5%20%2F%20160-06B6D4?style=for-the-badge&labelColor=0F172A" alt="Solved 5/160" /></a>
+  <a href="#-dashboard"><img src="https://img.shields.io/badge/Solved-6%20%2F%20160-06B6D4?style=for-the-badge&labelColor=0F172A" alt="Solved 6/160" /></a>
   <a href="https://github.com/supriyasinghdev/GFG_160/commits/main"><img src="https://img.shields.io/github/last-commit/supriyasinghdev/GFG_160?style=for-the-badge&color=8B5CF6&labelColor=0F172A" alt="Last Commit" /></a>
   <a href="https://github.com/supriyasinghdev/GFG_160/stargazers"><img src="https://img.shields.io/github/stars/supriyasinghdev/GFG_160?style=for-the-badge&color=F59E0B&labelColor=0F172A" alt="Stars" /></a>
 </p>
 
 <p>
   <a href="#-dashboard"><code>Dashboard</code></a> •
-  <a href="#-day-05-spotlight"><code>Latest Problem</code></a> •
+  <a href="#-day-06-spotlight"><code>Latest Problem</code></a> •
   <a href="#-solved-problems"><code>Solved Index</code></a> •
   <a href="#-topic-roadmap"><code>Roadmap</code></a> •
   <a href="#-repository-structure"><code>Structure</code></a>
@@ -35,71 +35,59 @@
 
 ---
 
-## ⚡ Day 05 Spotlight
+## ⚡ Day 06 Spotlight
 
 <table>
   <tr>
     <td width="62%" valign="top">
-      <h3>05. <a href="https://www.geeksforgeeks.org/problems/next-permutation5226/1">Next Permutation</a></h3>
+      <h3>06. <a href="https://www.geeksforgeeks.org/problems/buy-stock-2/1">Stock Buy and Sell – Max one Transaction Allowed</a></h3>
       <p>
         <img src="https://img.shields.io/badge/Topic-Arrays-0EA5E9?style=flat-square&labelColor=0F172A" alt="Arrays" />
-        <img src="https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=flat-square&labelColor=0F172A" alt="Medium" />
+        <img src="https://img.shields.io/badge/Difficulty-Easy-10B981?style=flat-square&labelColor=0F172A" alt="Easy" />
         <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square&labelColor=0F172A" alt="Java" />
         <img src="https://img.shields.io/badge/Time-O(n)-8B5CF6?style=flat-square&labelColor=0F172A" alt="Time O(n)" />
         <img src="https://img.shields.io/badge/Space-O(1)-06B6D4?style=flat-square&labelColor=0F172A" alt="Space O(1)" />
       </p>
-      <p><strong>Key Idea:</strong> Scan right-to-left to find the first pivot <code>arr[i] &lt; arr[i + 1]</code>, swap it with the rightmost greater element <code>arr[j]</code>, and reverse the suffix <code>[i+1..n-1]</code> in-place.</p>
+      <p><strong>Key Idea:</strong> Track the minimum buying price <code>minPrice</code> encountered so far in a single pass, and update <code>maxProfit</code> with <code>prices[i] - minPrice</code> at each day.</p>
       <p>
-        <a href="./005-next-permutation/005-next-permutation.java"><img src="https://img.shields.io/badge/View_Java_Solution-F59E0B?style=for-the-badge&logo=openjdk&logoColor=white" alt="View Java Solution" /></a>
-        <a href="./005-next-permutation/README.md"><img src="https://img.shields.io/badge/Problem_Notes-1E293B?style=for-the-badge&logo=markdown&logoColor=white" alt="Problem Notes" /></a>
+        <a href="./006-stock-buy-and-sell-one-transaction/006-stock-buy-and-sell-one-transaction.java"><img src="https://img.shields.io/badge/View_Java_Solution-F59E0B?style=for-the-badge&logo=openjdk&logoColor=white" alt="View Java Solution" /></a>
+        <a href="./006-stock-buy-and-sell-one-transaction/README.md"><img src="https://img.shields.io/badge/Problem_Notes-1E293B?style=for-the-badge&logo=markdown&logoColor=white" alt="Problem Notes" /></a>
       </p>
     </td>
     <td width="38%" valign="top">
       <p><strong>Quick Complexity &amp; Trace</strong></p>
       <ul>
-        <li><strong>Input:</strong> <code>[2, 4, 1, 7, 5, 0]</code></li>
-        <li><strong>Output:</strong> <code>[2, 4, 5, 0, 1, 7]</code></li>
-        <li><strong>In-Place:</strong> Pivot swap + suffix reverse</li>
-        <li><strong>Wrap-Around:</strong> Reverses full array if descending</li>
+        <li><strong>Input:</strong> <code>[7, 10, 1, 3, 6, 9, 2]</code></li>
+        <li><strong>Output:</strong> <code>8</code></li>
+        <li><strong>Constraint:</strong> Buy before sell (&le; 1 tx)</li>
+        <li><strong>Passes:</strong> Single linear scan</li>
       </ul>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>Preview Java Code — <code>005-next-permutation.java</code></strong></summary>
+<summary><strong>Preview Java Code — <code>006-stock-buy-and-sell-one-transaction.java</code></strong></summary>
 
 ```java
 class Solution {
-    void nextPermutation(int[] arr) {
-        int n = arr . length;
-        int i = n - 2;
-
-        while(i >= 0 && arr[i] >= arr[i + 1]) {
-            i--;
+    public int maxProfit(int[] prices) {
+        // Code here
+        if(prices == null || prices.length < 2){
+            return 0;
         }
 
-        if(i >= 0) {
-            int j = n - 1;
+        int minPrice = prices[0];
+        int maxProfit = 0;
 
-            while(arr[j] <= arr[i]) {
-                j--;
-            }
-            int temp = arr[i];
-            arr[i] = arr[j];
-            arr[j] = temp;
+        for(int i = 1; i < prices.length; i++){
+            int currentProfit = prices[i] - minPrice;
+
+            maxProfit = Math.max(maxProfit, currentProfit);
+
+            minPrice = Math.min(minPrice, prices[i]);
         }
-        int left = i + 1;
-        int right = n-1;
-
-        while(left < right) {
-            int temp = arr[left];
-            arr[left] = arr[right];
-            arr[right] = temp;
-
-            left++;
-            right--;
-        }
+        return maxProfit;
     }
 }
 ```
@@ -117,6 +105,7 @@ class Solution {
 | **`003`** | [Reverse an Array](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | `Arrays` | ![Easy](https://img.shields.io/badge/Easy-10B981?style=flat-square&labelColor=0F172A) | Two-Pointer In-Place Swap | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./003-reverse-an-array/003-reverse-an-array.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./003-reverse-an-array/README.md) |
 | **`004`** | [Rotate Array](https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1) | `Arrays` | ![Medium](https://img.shields.io/badge/Medium-F59E0B?style=flat-square&labelColor=0F172A) | Reversal Algorithm (3 Reverses) | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./004-rotate-array/004-rotate-array.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./004-rotate-array/README.md) |
 | **`005`** | [Next Permutation](https://www.geeksforgeeks.org/problems/next-permutation5226/1) | `Arrays` | ![Medium](https://img.shields.io/badge/Medium-F59E0B?style=flat-square&labelColor=0F172A) | Pivot Swap &amp; Suffix Reverse | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./005-next-permutation/005-next-permutation.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./005-next-permutation/README.md) |
+| **`006`** | [Stock Buy and Sell – Max one Transaction Allowed](https://www.geeksforgeeks.org/problems/buy-stock-2/1) | `Arrays` | ![Easy](https://img.shields.io/badge/Easy-10B981?style=flat-square&labelColor=0F172A) | Single-Pass Min Price Tracker | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](./006-stock-buy-and-sell-one-transaction/006-stock-buy-and-sell-one-transaction.java) | [![Notes](https://img.shields.io/badge/README-1E293B?style=flat-square&logo=markdown&logoColor=white)](./006-stock-buy-and-sell-one-transaction/README.md) |
 
 ---
 
@@ -124,7 +113,7 @@ class Solution {
 
 | Phase | Topic | Days | Solved | Progress | Status |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| `01` | **Arrays** | 1 – 13 | `5 / 13` | `▓▓▓▓░░░░░░` `38.5%` | ![Active](https://img.shields.io/badge/In_Progress-10B981?style=flat-square&labelColor=0F172A) |
+| `01` | **Arrays** | 1 – 13 | `6 / 13` | `▓▓▓▓▓░░░░░` `46.2%` | ![Active](https://img.shields.io/badge/In_Progress-10B981?style=flat-square&labelColor=0F172A) |
 | `02` | **Strings** | 14 – 20 | `0 / 7` | `░░░░░░░░░░` `0.0%` | ![Queued](https://img.shields.io/badge/Upcoming-334155?style=flat-square&labelColor=0F172A) |
 | `03` | **Sorting** | 21 – 27 | `0 / 7` | `░░░░░░░░░░` `0.0%` | ![Queued](https://img.shields.io/badge/Upcoming-334155?style=flat-square&labelColor=0F172A) |
 | `04` | **Searching** | 28 – 35 | `0 / 8` | `░░░░░░░░░░` `0.0%` | ![Queued](https://img.shields.io/badge/Upcoming-334155?style=flat-square&labelColor=0F172A) |
@@ -181,6 +170,14 @@ class Solution {
       <a href="./005-next-permutation/README.md"><img src="https://img.shields.io/badge/Docs-README-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 5 Docs" /></a>
     </td>
     <td width="50%" align="center">
+      <strong><code>006-stock-buy-and-sell-one-transaction/</code></strong><br />
+      <sub>Day 06 • Arrays • Java</sub><br /><br />
+      <a href="./006-stock-buy-and-sell-one-transaction/006-stock-buy-and-sell-one-transaction.java"><img src="https://img.shields.io/badge/Code-Java-F59E0B?style=flat-square&labelColor=0F172A" alt="Day 6 Code" /></a>
+      <a href="./006-stock-buy-and-sell-one-transaction/README.md"><img src="https://img.shields.io/badge/Docs-README-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 6 Docs" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
       <strong><code>assets/</code></strong><br />
       <sub>Visual SVGs</sub><br /><br />
       <a href="./assets"><img src="https://img.shields.io/badge/Browse-SVG_Assets-06B6D4?style=flat-square&labelColor=0F172A" alt="Browse SVG Assets" /></a>
