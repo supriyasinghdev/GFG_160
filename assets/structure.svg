@@ -32,7 +32,7 @@
   <text x="660" y="89" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">README.md</text>
 
   <!-- Central Spine & Branch Spurs -->
-  <line x1="600" y1="114" x2="600" y2="634" stroke="#334155" stroke-width="1.8" />
+  <line x1="600" y1="114" x2="600" y2="686" stroke="#334155" stroke-width="1.8" />
 
   <!-- Row 1 Spurs (assets/ & Future Days) -->
   <line x1="570" y1="190" x2="600" y2="190" stroke="#06B6D4" stroke-width="1.8" />
@@ -58,8 +58,11 @@
   <circle cx="570" cy="562" r="3.5" fill="#F59E0B" />
   <circle cx="630" cy="562" r="3.5" fill="#F59E0B" />
 
-  <!-- Row 5 Anchor (007) -->
-  <circle cx="600" cy="634" r="3.5" fill="#F59E0B" />
+  <!-- Row 5 Spurs (007 & 008) -->
+  <line x1="570" y1="686" x2="600" y2="686" stroke="#F59E0B" stroke-width="1.8" />
+  <line x1="600" y1="686" x2="630" y2="686" stroke="#F59E0B" stroke-width="1.8" />
+  <circle cx="570" cy="686" r="3.5" fill="#F59E0B" />
+  <circle cx="630" cy="686" r="3.5" fill="#F59E0B" />
 
   <!-- Card 1 (Row 1 Left): assets/ -->
   <rect x="46" y="138" width="524" height="104" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
@@ -78,8 +81,8 @@
 
   <!-- Card 2 (Row 1 Right): Future Days -->
   <rect x="630" y="138" width="524" height="104" rx="12" fill="#0B1120" fill-opacity="0.7" stroke="#334155" stroke-width="1.3" stroke-dasharray="5 4" />
-  <text x="650" y="166" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">008 – 160-*/</text>
-  <text x="1134" y="166" text-anchor="end" fill="#64748B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">153 Upcoming Days</text>
+  <text x="650" y="166" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">009 – 160-*/</text>
+  <text x="1134" y="166" text-anchor="end" fill="#64748B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">152 Upcoming Days</text>
   <line x1="650" y1="178" x2="1134" y2="178" stroke="#1E293B" stroke-width="1" />
   <rect x="650" y="188" width="234" height="36" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3" />
   <text x="664" y="210" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">NNN-problem-slug.{cpp,java}</text>
@@ -164,16 +167,29 @@
   <circle cx="914" cy="579" r="3" fill="#94A3B8" />
   <text x="924" y="583" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8">README.md</text>
 
-  <!-- Card 9 (Row 5 Centered): 007-stock-buy-and-sell-multiple/ -->
-  <rect x="338" y="634" width="524" height="104" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-  <rect x="338" y="634" width="524" height="4" rx="2" fill="#F59E0B" />
-  <text x="358" y="662" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">007-stock-buy-and-sell-multiple/</text>
-  <text x="842" y="662" text-anchor="end" fill="#FBBF24" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="600">Day 07 • Arrays • Medium • Java</text>
-  <line x1="358" y1="674" x2="842" y2="674" stroke="#1E293B" stroke-width="1" />
-  <rect x="358" y="686" width="310" height="34" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
-  <circle cx="372" cy="703" r="3" fill="#F59E0B" />
-  <text x="382" y="707" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.4">007-stock-buy-and-sell-multiple.java</text>
-  <rect x="684" y="686" width="158" height="34" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
-  <circle cx="698" cy="703" r="3" fill="#94A3B8" />
-  <text x="708" y="707" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8">README.md</text>
+  <!-- Card 9 (Row 5 Left): 007-stock-buy-and-sell-multiple/ -->
+  <rect x="46" y="634" width="524" height="104" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="46" y="634" width="524" height="4" rx="2" fill="#F59E0B" />
+  <text x="66" y="662" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">007-stock-buy-and-sell-multiple/</text>
+  <text x="550" y="662" text-anchor="end" fill="#FBBF24" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="600">Day 07 • Arrays • Medium • Java</text>
+  <line x1="66" y1="674" x2="550" y2="674" stroke="#1E293B" stroke-width="1" />
+  <rect x="66" y="686" width="310" height="34" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
+  <circle cx="80" cy="703" r="3" fill="#F59E0B" />
+  <text x="90" y="707" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.4">007-stock-buy-and-sell-multiple.java</text>
+  <rect x="392" y="686" width="158" height="34" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
+  <circle cx="406" cy="703" r="3" fill="#94A3B8" />
+  <text x="416" y="707" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8">README.md</text>
+
+  <!-- Card 10 (Row 5 Right): 008-stock-buy-and-sell-one-transaction/ -->
+  <rect x="630" y="634" width="524" height="104" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="630" y="634" width="524" height="4" rx="2" fill="#F59E0B" />
+  <text x="650" y="662" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">008-stock-buy-and-sell-one-transaction/</text>
+  <text x="1134" y="662" text-anchor="end" fill="#FBBF24" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Day 08 • Arrays • Easy • Java</text>
+  <line x1="650" y1="674" x2="1134" y2="674" stroke="#1E293B" stroke-width="1" />
+  <rect x="650" y="686" width="344" height="34" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
+  <circle cx="664" cy="703" r="3" fill="#F59E0B" />
+  <text x="674" y="707" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2">008-stock-buy-and-sell-one-transaction.java</text>
+  <rect x="1008" y="686" width="126" height="34" rx="6" fill="#0B1220" stroke="#1E293B" stroke-width="1" />
+  <circle cx="1022" cy="703" r="3" fill="#94A3B8" />
+  <text x="1032" y="707" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8">README.md</text>
 </svg>
